@@ -17,7 +17,7 @@
     "send-test-webhook": "node scripts/send-test-webhook.js"
   },
   "dependencies": {
-    "fastify": "^5.2.1"
+    "fastify": "^5.12.9"
   },
   "devDependencies": {
     "c8": "^12.0.0",
